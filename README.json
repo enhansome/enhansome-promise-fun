@@ -378,7 +378,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2025-09-21T06:45:21Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "sindresorhus",
             "repo": "p-props",
             "stars": 201,
@@ -1075,7 +1075,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:50:48.397Z",
+    "last_updated": "2026-11-29T18:20:57.801Z",
     "original_repository_info": {
       "archived": false,
       "description": "Promise packages, patterns, chat, and tutorials",
