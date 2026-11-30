@@ -27,7 +27,7 @@ I intend to use this space to document my promise modules, useful promise patter
 * **[p-timeout](https://github.com/sindresorhus/p-timeout) ⭐ 310 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-02**: Timeout a promise after a specified amount of time
 * **[p-lazy](https://github.com/sindresorhus/p-lazy) ⭐ 286 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-18**: Create a lazy promise that defers execution until `.then()` or `.catch()` is called
 * **[p-debounce](https://github.com/sindresorhus/p-debounce) ⭐ 241 | 🐛 2 | 🌐 JavaScript | 📅 2026-10-15**: Debounce promise-returning & async functions
-* **[p-props](https://github.com/sindresorhus/p-props) ⭐ 201 | 🐛 1 | 🌐 JavaScript | 📅 2025-09-21**: Like `Promise.all()` but for `Map` and `Object`
+* **[p-props](https://github.com/sindresorhus/p-props) ⭐ 201 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-21**: Like `Promise.all()` but for `Map` and `Object`
 * **[p-min-delay](https://github.com/sindresorhus/p-min-delay) ⭐ 177 | 🐛 0 | 🌐 JavaScript | 📅 2025-09-25**: Delay a promise a minimum amount of time
 * **[p-wait-for](https://github.com/sindresorhus/p-wait-for) ⭐ 170 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-15**: Wait for a condition to be true
 * **[p-mutex](https://github.com/sindresorhus/p-mutex) ⭐ 139 | 🐛 1 | 🌐 JavaScript | 📅 2025-07-06**: Ensure that only one operation accesses a particular resource at a time
@@ -95,4 +95,4 @@ console.log(result);
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
